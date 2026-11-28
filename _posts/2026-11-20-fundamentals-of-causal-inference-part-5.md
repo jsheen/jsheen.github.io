@@ -35,15 +35,35 @@ We can also estimate $$E[Y(V = 1)] - E[Y(V = 0)]$$ since $$E[Y(V = 1)] = E[Y \mi
 
 We can also label people depending on their compliace: if $$Z^1$$ and $$Z^0$$ are both 0, these are *never-takers*, if $$Z^1 = 1$$ and $$Z^0 = 0$$ these are *compliers*, if $$Z^1 = 0$$ and $$Z^0 = 1$$ these are *defiers*, if $$Z^1 = 1$$ and $$Z^0 = 1$$ these are *always-takers*. Compliers and defiers actually have random assignment, so we can learn something about effect of treatment. This is not the case for never-takers and always-takers.
 
-With instrumental variables we try to estimate a *local average treatment effect* rather than an average causal effect, such as $$E[Y(V = 1) \mid Z^1 = 1, Z^0 = 0] - E[Y(V = 0) \mid Z^1 = 1, Z^0 = 0]$$, or the causal effect in the same population of compliers of assigning the encouragement $$V$$, which is equal to $$E[Y(Z = 1) \mid Z^1 = 1, Z^0 = 0] - E[Y(Z = 0) \mid Z^1 = 1, Z^0 = 0]$$. This is known as the complier average causal effect (CACE). Any time we contrast outcomes in the same subpopulation of people we have a valid causal effect.
+With instrumental variables we try to estimate a *local average treatment effect* rather than an average causal effect, such as
+
+$$E[Y(V = 1) \mid Z^1 = 1, Z^0 = 0] - E[Y(V = 0) \mid Z^1 = 1, Z^0 = 0],$$
+
+or the causal effect in the same population of compliers of assigning the encouragement $$V$$, which is equal to
+
+$$E[Y(Z = 1) \mid Z^1 = 1, Z^0 = 0] - E[Y(Z = 0) \mid Z^1 = 1, Z^0 = 0].$$
+
+This is known as the complier average causal effect (CACE). Any time we contrast outcomes in the same subpopulation of people we have a valid causal effect.
 
 In observed data, we unfortunately won't identify a person's compliance class completely: we can narrow it down to two options. For example, if an individual has $$V = 0$$ and $$Z = 0$$, then we know that their $$Z^{V=0} = 0$$, and they can either be never-takers or compliers. Similarly if an individual has $$V = 0$$ and $$Z = 1$$ we know their $$Z^{V=0} = 1$$, but we don't know whether they are always-takers or defiers. These are therefore latent, meaning they are not directly observable. Statisticians usually make a *monotonicity assumption* that there are no defiers. That is, no one does exactly the opposite of what they are assigned. It is called the monotonicity assumption because the probability of treatment should increase with more encouragement.
 
 ## Causal effect identification and estimation for instrumental variable analyses
 
-Our goal is to estimate $$E[Y(Z = 1) - Y(Z = 0) \mid compliers]$$. We had previously discussed how to identify the ITT or intention-to-treat effect which is $$E[Y(V = 1) - Y(V = 0)] = E[Y \mid V = 1] - E[Y \mid V = 0]$$. We can use the old trick of conditioning and averaging among subpopulation for example to obtain $$E[Y \mid V = 1] = E[Y \mid V = 1, \text{always takers}]P(\text{always takers}) + E[Y \mid V = 1, \text{always takers}]P(\text{always takers}) + E[Y \mid V = 1, \text{never takers}]P(\text{never takers}) + E[Y \mid V = 1, \text{compliers}]P(\text{compliers})$$. Note that among never takers and always takers $$V$$ does nothing, for example $$E[Y \mid V = 1, \text{always takers}] = E[Y \mid \text{always takers}]$$. Also note that we don't include condition on $$V = 1$$ in the probabilities e.g. $$P(\text{never takers} \mid V = 1) = (\text{never takers})$$ since these are attributes that already exist in the population, and should have nothing to do with the randomization of $$V$$.
+Our goal is to estimate $$E[Y(Z = 1) - Y(Z = 0) \mid compliers]$$. We had previously discussed how to identify the ITT or intention-to-treat effect which is
 
-Given these facts, it turns out that when we take the difference $$E[Y \mid V = 1] - E[Y \mid V = 0] = E[Y \mid V = 1, \text{compliers}]P(\text{compliers}) - E[Y \mid V = 0, \text{compliers}]P(\text{compliers})$$. If we divide by $$P(\text{compliers})$$ we end up with $$E[Y \mid V = 1, \text{compliers}] - E[Y \mid V = 0, \text{compliers}]$$ on the right hand side which equals $$E[Y(Z = 1) \mid \text{compliers}] - E[Y(Z = 0) \mid \text{compliers}]$$ since $$V$$ translate to $$Z$$ directly since these are compliers. Note also for the left hand side that $$P(\text{compliers}) = E[Z \mid V = 1] - E[Z \mid V = 0]$$ since $$E[Z \mid V = 1]$$ is the proportion that are always takers or compliers and $$E[Z \mid V = 0]$$ is the proportion of always takers since there are no defiers. Therefore the CACE (causal average causal effect) is the intention to treat effect divided by the causal effect of treatment assignment on treatment received. Thus, even if we don't know exactly who are the compliers, we can still estimate this effect. Note that the ITT effect is an underestimate of CACE because some people assigned to treatment did not take it if $$P(\text{compliers})$$ is less than 1 (noncompliance).
+$$E[Y(V = 1) - Y(V = 0)] = E[Y \mid V = 1] - E[Y \mid V = 0].$$
+
+We can use the old trick of conditioning and averaging among subpopulation for example to obtain
+
+$$E[Y \mid V = 1] = E[Y \mid V = 1, \text{always takers}]P(\text{always takers}) + E[Y \mid V = 1, \text{always takers}]P(\text{always takers}) + E[Y \mid V = 1, \text{never takers}]P(\text{never takers}) + E[Y \mid V = 1, \text{compliers}]P(\text{compliers}).$$
+
+Note that among never takers and always takers $$V$$ does nothing, for example $$E[Y \mid V = 1, \text{always takers}] = E[Y \mid \text{always takers}]$$. Also note that we don't include condition on $$V = 1$$ in the probabilities e.g. $$P(\text{never takers} \mid V = 1) = (\text{never takers})$$ since these are attributes that already exist in the population, and should have nothing to do with the randomization of $$V$$.
+
+Given these facts, it turns out that when we take the difference
+
+$$E[Y \mid V = 1] - E[Y \mid V = 0] = E[Y \mid V = 1, \text{compliers}]P(\text{compliers}) - E[Y \mid V = 0, \text{compliers}]P(\text{compliers}).$$
+
+If we divide by $$P(\text{compliers})$$ we end up with $$E[Y \mid V = 1, \text{compliers}] - E[Y \mid V = 0, \text{compliers}]$$ on the right hand side which equals $$E[Y(Z = 1) \mid \text{compliers}] - E[Y(Z = 0) \mid \text{compliers}]$$ since $$V$$ translate to $$Z$$ directly since these are compliers. Note also for the left hand side that $$P(\text{compliers}) = E[Z \mid V = 1] - E[Z \mid V = 0]$$ since $$E[Z \mid V = 1]$$ is the proportion that are always takers or compliers and $$E[Z \mid V = 0]$$ is the proportion of always takers since there are no defiers. Therefore the CACE (causal average causal effect) is the intention to treat effect divided by the causal effect of treatment assignment on treatment received. Thus, even if we don't know exactly who are the compliers, we can still estimate this effect. Note that the ITT effect is an underestimate of CACE because some people assigned to treatment did not take it if $$P(\text{compliers})$$ is less than 1 (noncompliance).
 
 ### Instrumental variables in observational studies
 

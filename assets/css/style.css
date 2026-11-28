@@ -143,3 +143,15 @@ a.tile:hover { opacity: .85; text-decoration: none; }
 
 .site-footer { margin-top: 24px; padding: 20px 0; color: var(--muted); font-size: 0.75rem; }
 .nowrap { white-space: nowrap; }
+
+/* Phones: keep all five tabs inside the column, and let photos fill the width */
+@media (max-width: 480px) {
+  .tabs { gap: 0; justify-content: space-between; }
+  .tab-end { margin-left: 0; }
+  .collage { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  /* blog topics on one line; the post count drops below only on very narrow phones */
+  .blog-bar { flex-wrap: wrap; row-gap: 4px; }
+  .topic-list { flex-wrap: nowrap; gap: 12px; }
+  .topic { font-size: 0.76rem; white-space: nowrap; }
+  .post-count { margin-left: auto; }
+}
