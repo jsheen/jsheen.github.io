@@ -6,7 +6,7 @@ date: 2026-12-01 09:00:00 -0500
 tags: [biotech, causal-inference]
 ---
 
-One of my favorite books as an undergraduate student was "The Dreams of Reason" by Heinz Pagels, which was recommended to me by my biophysics professor. In it, Pagels describes the ability for computers to simulate biological systems. At the moment, I feel other dreams are emerging, and what's exciting is what happens when they interact, provide solutions to, and are eventually, inevitably, humbled by biological complexity.
+One of my favorite books as an undergraduate student was "The Dreams of Reason" by Heinz Pagels,[^1] which was recommended to me by my biophysics professor. In it, Pagels describes the ability for computers to simulate biological systems. At the moment, I feel other dreams are emerging, and what's exciting is what happens when they interact, provide solutions to, and are eventually, inevitably, humbled by biological complexity.
 
 First, as an aside, I should mention that there is the general way that artificial intelligence has helped us as extremely good, and fun, information retrieval. It's like a telescope that, when used correctly, increases our understanding of the universe. A point of caution: one must remember that it does not truly think like humans, but it does, probabilistically, normally produce understandable information and judgments from a human library of knowledge. I tend to think of it as akin to an instant-access librarian: it has its own judgment and taste, and can still make minor mistakes, but has access to the entirety of human information. It would be a mistake not to take advantage of this.
 
@@ -16,5 +16,8 @@ One potential idea that has come to the fore is whether artificial intelligence 
 
 Part of the fun of this current moment is nobody being particularly sure where the innovation will emerge. What methodologies, either conceptual or mathematical, will meet it? That move still requires a touch of genuine human creativity.
 
-[^1]: https://www.fastcompany.com/91649738/amazon-thinks-math-can-solve-ai-agents-biggest-problem
-[^2]: https://statmodeling.stat.columbia.edu/2021/05/23/thinking-fast-slow-and-not-at-all-system-3-jumps-the-shark/
+I've always loved the last line of the introduction to "The Dreams of Reason": "Meanwhile I was back east working on the symmetries of the quantum particles, pushing the edge of darkness, in the only way I knew how, farther away."
+
+[^1]: https://archive.org/details/dreamsofreason00hein_0
+[^2]: https://www.fastcompany.com/91649738/amazon-thinks-math-can-solve-ai-agents-biggest-problem
+[^3]: https://statmodeling.stat.columbia.edu/2021/05/23/thinking-fast-slow-and-not-at-all-system-3-jumps-the-shark/
