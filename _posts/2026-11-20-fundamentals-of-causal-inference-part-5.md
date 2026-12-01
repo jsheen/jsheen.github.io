@@ -33,7 +33,7 @@ We can also estimate $$E[Y(V = 1)] - E[Y(V = 0)]$$ since $$E[Y(V = 1)] = E[Y \mi
 
 ### Compliance classes
 
-We can also label people depending on their compliace: if $$Z^1$$ and $$Z^0$$ are both 0, these are *never-takers*, if $$Z^1 = 1$$ and $$Z^0 = 0$$ these are *compliers*, if $$Z^1 = 0$$ and $$Z^0 = 1$$ these are *defiers*, if $$Z^1 = 1$$ and $$Z^0 = 1$$ these are *always-takers*. Compliers and defiers actually have random assignment, so we can learn something about effect of treatment. This is not the case for never-takers and always-takers.
+We can also label people depending on their compliance: if $$Z^1$$ and $$Z^0$$ are both 0, these are *never-takers*, if $$Z^1 = 1$$ and $$Z^0 = 0$$ these are *compliers*, if $$Z^1 = 0$$ and $$Z^0 = 1$$ these are *defiers*, if $$Z^1 = 1$$ and $$Z^0 = 1$$ these are *always-takers*. Compliers and defiers actually have random assignment, so we can learn something about effect of treatment. This is not the case for never-takers and always-takers.
 
 With instrumental variables we try to estimate a *local average treatment effect* rather than an average causal effect, such as
 
