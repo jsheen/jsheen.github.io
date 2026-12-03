@@ -5,6 +5,12 @@
 #   link:    URL the tile opens (optional)
 #   image:   picture to fill the tile, e.g. /assets/img/cartoons.jpg (optional)
 #   shape:   square or rectangle (rectangle is twice as wide); default square
+- title: "StatLoop"
+  caption: "StatLoop"
+  link: "https://github.com/jsheen/StatLoop"
+  image: /assets/img/statloop.svg
+  shape: square
+
 - title: "pixelMalariaPredict"
   caption: "pixelMalariaPredict"
   link: "https://github.com/jsheen/secVegDefo"
