@@ -26,9 +26,9 @@
     {% endif %}
   {% endfor %}
   {% if outline != "" %}{% assign outline = outline | append: "." %}{% endif %}
-  {% if post.summary or words > 40 %}
   {% assign id_from = 'id="ref-' %}{% assign id_to = 'id="' | append: post.slug | append: '-ref-' %}
   {% assign href_from = 'href="#ref-' %}{% assign href_to = 'href="#' | append: post.slug | append: '-ref-' %}
+  {% if post.summary or words > 40 %}
   <details class="post-item" id="{{ post.slug }}">
     <summary>
       {{ meta }}
@@ -45,7 +45,7 @@
   <div class="post-item post-short" id="{{ post.slug }}">
     {{ meta }}
     <span class="post-title">{{ post.title }}</span>
-    <div class="post-short-body">{{ post.content }}</div>
+    <div class="post-short-body">{{ post.content | replace: id_from, id_to | replace: href_from, href_to }}</div>
   </div>
   {% endif %}
   </li>

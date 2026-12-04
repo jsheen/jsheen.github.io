@@ -156,8 +156,14 @@ a.tile:hover { opacity: .85; text-decoration: none; }
   .post-count { margin-left: auto; }
 }
 
+/* References heading: smaller than section headings */
+.post h2[id^="references"],
+.post-short-body h2[id^="references"] { font-size: 0.95rem; }
+
 /* Reference lists and footnotes: links look like text, turn green on hover */
 .post h2[id^="references"] + ol a,
+.post-short-body h2[id^="references"] + ol a,
 .post .footnotes a { color: inherit; text-decoration: none; }
 .post h2[id^="references"] + ol a:hover,
+.post-short-body h2[id^="references"] + ol a:hover,
 .post .footnotes a:hover { color: var(--accent); text-decoration: none; }
