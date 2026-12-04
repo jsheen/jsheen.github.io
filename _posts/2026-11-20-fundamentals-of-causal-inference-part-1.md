@@ -57,5 +57,5 @@ One last challenge is that although start of follow-up time of treated individua
 
 ## References
 
-1. <span id="ref-1"></span>S. Ellenberg. People & perspectives: Susan Ellenberg. <https://www.youtube.com/watch?v=aMkO5vezUcs>.
-2. <span id="ref-2"></span>J. Roy. A crash course in causality: Inferring causal effects from observational data. <https://www.coursera.org/learn/crash-course-in-causality>.
+1. <span id="ref-1"></span>[S. Ellenberg. People & perspectives: Susan Ellenberg.](https://www.youtube.com/watch?v=aMkO5vezUcs)
+2. <span id="ref-2"></span>[J. Roy. A crash course in causality: Inferring causal effects from observational data.](https://www.coursera.org/learn/crash-course-in-causality)

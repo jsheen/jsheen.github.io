@@ -98,5 +98,5 @@ Then like before a randomization test for analysis can be used after matching on
 
 ## References
 
-1. <span id="ref-1"></span>J. Roy. A crash course in causality: Inferring causal effects from observational data. <https://www.coursera.org/learn/crash-course-in-causality>.
-2. <span id="ref-2"></span>Paul R Rosenbaum. Sensitivity analysis in observational studies. *Encyclopedia of statistics in behavioral science*, 4:1809–1814, 2005.
+1. <span id="ref-1"></span>[J. Roy. A crash course in causality: Inferring causal effects from observational data.](https://www.coursera.org/learn/crash-course-in-causality)
+2. <span id="ref-2"></span>[Paul R Rosenbaum. Sensitivity analysis in observational studies. *Encyclopedia of statistics in behavioral science*, 4:1809–1814, 2005.](https://doi.org/10.1002/0470013192.bsa606)

@@ -88,4 +88,4 @@ We should note that there could be a case where the backdoor path criterion cann
 
 ## References
 
-1. <span id="ref-1"></span>J. Roy. A crash course in causality: Inferring causal effects from observational data. <https://www.coursera.org/learn/crash-course-in-causality>.
+1. <span id="ref-1"></span>[J. Roy. A crash course in causality: Inferring causal effects from observational data.](https://www.coursera.org/learn/crash-course-in-causality)

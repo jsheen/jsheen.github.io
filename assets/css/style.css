@@ -155,3 +155,7 @@ a.tile:hover { opacity: .85; text-decoration: none; }
   .topic { font-size: 0.76rem; white-space: nowrap; }
   .post-count { margin-left: auto; }
 }
+
+/* Reference list: each entry links to its source; same color as text, underline on hover */
+.post h2[id^="references"] + ol a { color: inherit; text-decoration: none; }
+.post h2[id^="references"] + ol a:hover { text-decoration: underline; }

@@ -136,4 +136,4 @@ We see that the numerator of the first term will go to 0 in expectation, leaving
 
 ## References
 
-1. <span id="ref-1"></span>J. Roy. A crash course in causality: Inferring causal effects from observational data. <https://www.coursera.org/learn/crash-course-in-causality>.
+1. <span id="ref-1"></span>[J. Roy. A crash course in causality: Inferring causal effects from observational data.](https://www.coursera.org/learn/crash-course-in-causality)
