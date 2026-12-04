@@ -13,14 +13,8 @@
 
 - title: "pixelMalariaPredict"
   caption: "pixelMalariaPredict"
-  link: "https://github.com/jsheen/secVegDefo"
+  link: "https://github.com/jsheen/pixelMalariaBrazil"
   image: /assets/img/pixel-mosquito.svg
-  shape: square
-
-- title: "InterferenceAudit"
-  caption: "InterferenceAudit"
-  link: "https://github.com/jsheen/InterferenceAudit"
-  image: /assets/img/interference.svg
   shape: square
 
 - title: "PushPin"
