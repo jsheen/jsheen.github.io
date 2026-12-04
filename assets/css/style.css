@@ -156,11 +156,8 @@ a.tile:hover { opacity: .85; text-decoration: none; }
   .post-count { margin-left: auto; }
 }
 
-/* Reference list: each entry links to its source; text color with a subtle underline, accent on hover */
-.post h2[id^="references"] + ol a {
-  color: inherit;
-  text-decoration: underline;
-  text-decoration-color: color-mix(in srgb, currentColor 35%, transparent);
-  text-underline-offset: 2px;
-}
-.post h2[id^="references"] + ol a:hover { color: var(--accent); text-decoration-color: currentColor; }
+/* Reference lists and footnotes: links look like text, turn green on hover */
+.post h2[id^="references"] + ol a,
+.post .footnotes a { color: inherit; text-decoration: none; }
+.post h2[id^="references"] + ol a:hover,
+.post .footnotes a:hover { color: var(--accent); text-decoration: none; }
