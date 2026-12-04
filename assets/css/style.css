@@ -156,8 +156,8 @@ a.tile:hover { opacity: .85; text-decoration: none; }
   .post-count { margin-left: auto; }
 }
 
-/* References heading in short feed posts: same size as section headings in full posts */
-.post-short-body h2[id^="references"] { font-size: 1.15rem; }
+/* References heading in short feed posts: same size as the post title above it */
+.post-short-body h2[id^="references"] { font-size: 1rem; }
 
 /* Reference lists and footnotes: links look like text, turn green on hover */
 .post h2[id^="references"] + ol a,
