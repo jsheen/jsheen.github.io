@@ -18,7 +18,7 @@ And file under Dept. of far-flung idea(l)s: integration of biological and machin
 ## Thoughts
 File under Dept. of statistical learning from Po-Ling Loh.<sup>[4](#ref-4)</sup>
 
-I feel that there may be an emerging 'meta' level of scientific inquiry. When artificial intelligence can begin to be utilized and trusted for specific tasks, the task may become visualizing how disparate research questions and techniques can be combined into one. For example, current precision medicine models utilize deep learning networks that try to optimize accurate prediction, but don't seem to consider target-trial emulation, immortal time bias, etc. during development, I suppose due to boundaries between disciplines. Artificial intelligence may make it more possible to thus combine these methodologies into a single pipeline that can (hopefully) lead to increased understanding of disease and clinical outcomes.
+I feel that there may be an emerging 'meta' level of scientific inquiry. When artificial intelligence can begin to be utilized and trusted for specific tasks, the human task may become visualizing how disparate research questions and techniques can be combined into one. For example, current precision medicine models utilize deep learning networks that try to optimize accurate prediction, but don't seem to consider target-trial emulation, immortal time bias, etc. during development, I suppose due to boundaries between disciplines. Artificial intelligence may make it more possible to thus combine these methodologies into a single pipeline that can (hopefully) lead to increased understanding of disease and clinical outcomes.
 
 ## References
 1. <span id="ref-1"></span>[J. Sheen. StatLoop. GitHub repository.](https://github.com/jsheen/StatLoop)
