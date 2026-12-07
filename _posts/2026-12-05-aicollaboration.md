@@ -6,7 +6,7 @@ date: 2026-12-05 09:00:00 -0500
 tags: [causal-inference, biotech]
 ---
 
-## Projects
+## Projects {#aicollaboration-projects}
 Biotechnology pipelines for phase III drug discovery trials (e.g. Roche's enicepatide for diabetes) can be made more robust. Here, I'm showing a pipeline I built,<sup>[1](#ref-1)</sup> that considers the safe deployment of artificial intelligence technologies in the clinical development pipeline.
 
 This repository has an optional module to check for potential spillover in the clinical development pipeline that can artificially narrow confidence intervals. This stems from my background in infectious diseases where interference is normally a given, but is not as relevant for individual level drugs. It's a niche double check.
