@@ -1,7 +1,7 @@
 ---
 layout: post
 category: biotech
-title: "Developing projects and thoughts about about the AI frontier in biotech"
+title: "Developing projects and thoughts about the AI frontier in biotech"
 date: 2026-12-05 09:00:00 -0500
 tags: [causal-inference, biotech]
 ---
