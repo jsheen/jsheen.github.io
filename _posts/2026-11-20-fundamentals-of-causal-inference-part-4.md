@@ -122,7 +122,7 @@ $$\frac{1}{n} \sum_{i=1}^{n} Z_i Y_i + (1 - Z_i) m_1(X_i)$$
 
 Which is essentially averaging over all individuals: if $$Z = 1$$ for an individual, use their observed $$Y$$ and for other subjects, use the *predicted* Y given $$X_i$$ if $$Z$$ had been 1.
 
-A *doubly robust estimator* is an estimator that is unbiased if either the propensiity score model *or* the outcome regression model are correctly specified. Here is an example:
+A *doubly robust estimator* is an estimator that is unbiased if either the propensity score model *or* the outcome regression model are correctly specified. Here is an example:
 
 $$\frac{1}{n} \sum_{i=1}^{n} \frac{Z_i Y_i}{\pi_i(X_i)} - \frac{Z_i - \pi_i(X_i)}{\pi_i(X_i)} m_1(X_i)$$
 
