@@ -1,7 +1,7 @@
 ---
 layout: post
 category: biotech
-title: "Links for projects concerning AI in biology"
+title: "Links to explore AI and biology interface"
 date: 2026-12-05 09:00:00 -0500
 tags: [causal-inference, biotech]
 ---
