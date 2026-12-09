@@ -1,9 +1,0 @@
----
-layout: post
-category: biotech
-title: "Biological complexity"
-date: 2026-11-21 10:00:00 -0500
-tags: [biology, ai]
----
-
-File under Dept. of random observations: many have stumbled upon the inability for artificial intelligence to do well in low dimensional areas where much is unknown. I still feel this is the most interesting frontier of human endeavors. It's always been there, it just got a little blurry for a moment.
