@@ -5,16 +5,24 @@
 #   link:    URL the tile opens (optional)
 #   image:   picture to fill the tile, e.g. /assets/img/cartoons.jpg (optional)
 #   shape:   square or rectangle (rectangle is twice as wide); default square
+# Aliado lives inside the pixelMalariaBrazil repo: the LLM chat interface
+# that uses the pixelMalariaBrazil model under the hood.
+- title: "Aliado"
+  caption: "Aliado"
+  link: "https://github.com/jsheen/pixelMalariaBrazil/blob/main/docs/aliado.md"
+  image: /assets/img/aliado.svg
+  shape: square
+
+- title: "PixelMalaria"
+  caption: "PixelMalaria"
+  link: "https://github.com/jsheen/pixelMalariaBrazil"
+  image: /assets/img/pixel-mosquito.svg
+  shape: square
+
 - title: "StatLoop"
   caption: "StatLoop"
   link: "https://github.com/jsheen/StatLoop"
   image: /assets/img/statloop.svg
-  shape: square
-
-- title: "pixelMalariaPredict"
-  caption: "pixelMalariaPredict"
-  link: "https://github.com/jsheen/pixelMalariaBrazil"
-  image: /assets/img/pixel-mosquito.svg
   shape: square
 
 - title: "Single-panel cartoons"
