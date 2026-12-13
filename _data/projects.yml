@@ -20,7 +20,7 @@
   shape: square
 
 - title: "StatLoop"
-  caption: "StatLoop (in development)"
+  caption: "StatLoop (dev)"
   link: "https://github.com/jsheen/StatLoop"
   image: /assets/img/statloop.svg
   shape: square
