@@ -1,0 +1,107 @@
+# Peer-reviewed publications shown in the Publications tab, newest first.
+# Fields: title, authors, venue, year, url, note (optional).
+# Authors are written "Last, F. M." and "Sheen, J." is bolded automatically.
+# Mark co-first authors with * and co-senior authors with †, and explain
+# the marks in note.
+- title: "Challenges for the effectiveness of infectious disease interventions during global change"
+  authors: "Sheen, J., Howerton, E., Burrows, H. A., Rice, B. L., & Saad-Roy, C. M."
+  venue: "Communications Health"
+  year: 2026
+  url: https://doi.org/10.1038/s44528-026-00044-z
+
+- title: "Coevolution of host resistance and pathogen exploitation in a propagule-mediated infection model"
+  authors: "Singh, P., Sheen, J., Saad-Roy, C. M., Levy, M. Z., & Metcalf, C. J. E."
+  venue: "PLOS Computational Biology"
+  year: 2026
+  url: https://doi.org/10.1371/journal.pcbi.1013999
+
+- title: "Characterizing Newcastle disease virus transmission dynamics and the impact of vaccination in village settings"
+  authors: "Sheen, J., Nguyen, M. M., Ravelomanantsoa, M. A., Randriamady, H. J., Andriamananjara-Cunderlik, K., Metcalf, C. J. E., & Golden, C. D."
+  venue: "Proceedings of the Royal Society B"
+  year: 2026
+  url: https://doi.org/10.1098/rspb.2025.2630
+
+- title: "Global vaccination coverage and disease incidence in cattle, pigs, and poultry"
+  authors: "Gleason, A., Impalli, I., Sheen, J., Cabezas Murillo, A., Grenfell, B. T., Levin, S. A., Van Boeckel, T. P., & Laxminarayan, R."
+  venue: "Proceedings of the National Academy of Sciences"
+  year: 2025
+  url: https://doi.org/10.1073/pnas.2515557122
+
+- title: "Design of field trials for the evaluation of transmissible vaccines in animal populations"
+  authors: "Sheen, J., Kennedy-Shaffer, L., Levy, M. Z., & Metcalf, C. J. E."
+  venue: "PLOS Computational Biology"
+  year: 2025
+  url: https://doi.org/10.1371/journal.pcbi.1012779
+
+- title: "Unlock the potential of vaccines in food-producing animals"
+  authors: "Laxminarayan, R., Gleason, A., Sheen, J., Saad-Roy, C. M., Metcalf, C. J. E., Palmer, G. H., & Fèvre, E. M."
+  venue: "Science"
+  year: 2024
+  url: https://doi.org/10.1126/science.adj5918
+
+- title: "Integrating diversity, equity, and inclusion into preclinical, clinical, and public health mathematical models"
+  authors: "Sheen, J., Curtin, L., Finley, S., Konstorum, A., McGee, R., & Craig, M."
+  venue: "Bulletin of Mathematical Biology"
+  year: 2024
+  url: https://doi.org/10.1007/s11538-024-01282-4
+
+- title: "Inferring COVID-19 testing and vaccination behavior from New Jersey testing data"
+  authors: "Freedman, A. S., Sheen, J., Tsai, S., Yao, J., Lifshitz, E., Adinaro, D., Levin, S. A., Grenfell, B. T., & Metcalf, C. J. E."
+  venue: "Proceedings of the National Academy of Sciences"
+  year: 2024
+  url: https://doi.org/10.1073/pnas.2314357121
+
+- title: "Developing transmissible vaccines for animal infections"
+  authors: "Streicker, D. G., Griffiths, M. E., Antia, R., Bergner, L., Bowman, P., dos Santos de Moraes, M. V., Esvelt, K., Famulare, M., Gilbert, A., He, B., Jarvis, M. A., Kennedy, D. A., Kuzma, J., Nasimiyu Wanyonyi, C., Remien, C., Rocke, T., Rosenke, K., Schreiner, C., Sheen, J., Simons, D., Yordanova, I. A., Bull, J. J., & Nuismer, S. L."
+  venue: "Science"
+  year: 2024
+  url: https://doi.org/10.1126/science.adn3231
+
+- title: "Markets as drivers of selection for highly virulent poultry pathogens"
+  authors: "Sheen, J., Rasambainarivo, F., Saad-Roy, C. M., Grenfell, B. T., & Metcalf, C. J. E."
+  venue: "Nature Communications"
+  year: 2024
+  url: https://doi.org/10.1038/s41467-024-44777-3
+
+- title: "Modeling the impact of xenointoxication in dogs to halt <em>Trypanosoma cruzi</em> transmission"
+  authors: "Rokhsar, J. L., Raynor, B., Sheen, J., Goldstein, N. D., Levy, M. Z., & Castillo-Neyra, R."
+  venue: "PLOS Computational Biology"
+  year: 2023
+  url: https://doi.org/10.1371/journal.pcbi.1011115
+
+- title: "Do incentives crowd out motivation? A feasibility study of a community vector-control campaign in Peru"
+  authors: "Buttenheim, A. M., Castillo-Neyra, R., Arevalo-Nieto, C., Shinnick, J. E., Sheen, J., Volpp, K. G., Paz-Soldan, V., Behrman, J. R., & Levy, M. Z."
+  venue: "Behavioral Medicine"
+  year: 2023
+  url: https://doi.org/10.1080/08964289.2021.1977603
+
+- title: "Incentivizing optimal risk map use for <em>Triatoma infestans</em> surveillance in urban environments"
+  authors: "Arevalo-Nieto, C., Sheen, J., Condori-Luna, G. F., Condori-Pino, C., Shinnick, J., Peterson, J. K., Castillo-Neyra, R., & Levy, M. Z."
+  venue: "PLOS Global Public Health"
+  year: 2022
+  url: https://doi.org/10.1371/journal.pgph.0000145
+
+- title: "The required size of cluster randomized trials of nonpharmaceutical interventions in epidemic settings"
+  authors: "Sheen, J., Haushofer, J., Metcalf, C. J. E., & Kennedy-Shaffer, L."
+  venue: "Statistics in Medicine"
+  year: 2022
+  url: https://doi.org/10.1002/sim.9365
+
+- title: "The effect of eviction moratoria on the transmission of SARS-CoV-2"
+  authors: "Nande, A.*, Sheen, J.*, Walters, E. L., Klein, B., Chinazzi, M., Gheorghe, A. H., Adlam, B., Shinnick, J., Tejeda, M. F., Scarpino, S. V., Vespignani, A., Greenlee, A. J., Schneider, D., Levy, M. Z.†, & Hill, A. L.†"
+  note: "*Co-first authors. †Co-senior authors."
+  venue: "Nature Communications"
+  year: 2021
+  url: https://doi.org/10.1038/s41467-021-22521-5
+
+- title: "Dynamics of COVID-19 under social distancing measures are driven by transmission network structure"
+  authors: "Nande, A., Adlam, B., Sheen, J., Levy, M. Z., & Hill, A. L."
+  venue: "PLOS Computational Biology"
+  year: 2021
+  url: https://doi.org/10.1371/journal.pcbi.1008684
+
+- title: "Integrating evidence, models and maps to enhance Chagas disease vector surveillance"
+  authors: "Gutfraind, A., Peterson, J. K., Billig Rose, E., Arevalo-Nieto, C., Sheen, J., Condori-Luna, G. F., Tankasala, N., Castillo-Neyra, R., Condori-Pino, C., Anand, P., Naquira-Velarde, C., & Levy, M. Z."
+  venue: "PLOS Neglected Tropical Diseases"
+  year: 2018
+  url: https://doi.org/10.1371/journal.pntd.0006883

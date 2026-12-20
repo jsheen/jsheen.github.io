@@ -11,7 +11,8 @@ lazy_math: true   # posts are typeset when expanded, not while hidden
   <div class="panel panel-main">
   <div class="tabs" role="tablist" aria-label="Sections">
     <button class="tab" role="tab" id="tab-blog" aria-controls="blog" aria-selected="true">Blog</button>
-    <button class="tab" role="tab" id="tab-projects" aria-controls="projects" aria-selected="false" tabindex="-1">Projects</button>
+    <button class="tab" role="tab" id="tab-research" aria-controls="research" aria-selected="false" tabindex="-1">Research</button>
+    <button class="tab" role="tab" id="tab-publications" aria-controls="publications" aria-selected="false" tabindex="-1">Publications</button>
     <button class="tab" role="tab" id="tab-photos" aria-controls="photos" aria-selected="false" tabindex="-1">Photos</button>
     <button class="tab" role="tab" id="tab-links" aria-controls="links" aria-selected="false" tabindex="-1">Links</button>
     <button class="tab tab-end" role="tab" id="tab-bio" aria-controls="bio" aria-selected="false" tabindex="-1">Bio</button>
@@ -30,17 +31,24 @@ lazy_math: true   # posts are typeset when expanded, not while hidden
     {% include post-groups.html posts=site.posts %}
   </section>
 
-  <section class="tab-panel" id="projects" role="tabpanel" aria-labelledby="tab-projects" hidden>
-    <ul class="project-grid">
-      {% for project in site.data.projects %}
-      <li class="project{% if project.shape == 'rectangle' %} project-wide{% endif %}">
-        {% if project.link %}<a class="tile" href="{{ project.link }}">{% else %}<div class="tile">{% endif %}
-          {% if project.image %}<img src="{{ project.image | relative_url }}" alt="{{ project.title }}">{% else %}<span class="tile-title">{{ project.title }}</span>{% endif %}
-        {% if project.link %}</a>{% else %}</div>{% endif %}
-        {% if project.caption %}<p class="tile-caption" title="{{ project.caption }}">{{ project.caption }}</p>{% endif %}
-      </li>
-      {% endfor %}
-    </ul>
+  <section class="tab-panel" id="research" role="tabpanel" aria-labelledby="tab-research" hidden>
+    <!-- Research areas: replace the placeholder below with your descriptions. -->
+    <div class="research-areas">
+      <section class="research-area">
+        <h3>Treatment effect estimation</h3>
+        <p>I develop causal inference frameworks to understand <a href="https://doi.org/10.1371/journal.pcbi.1012779">the protective effects of novel treatments</a>. My co-authors and I have also developed both <a href="https://doi.org/10.1002/sim.9365">analytical and simulation techniques</a> so that such trial designs are adequately powered. I also use dynamical-model based approaches, fit with <a href="https://doi.org/10.1098/rspb.2025.2630">maximum likelihood estimation</a> and <a href="https://doi.org/10.1073/pnas.2314357121">Markov chain Monte Carlo</a>, to estimate treatment effects. I am also interested in using simulation approaches of dynamical systems to understand <a href="https://doi.org/10.1038/s41467-021-22521-5">longitudinal effects of current treatments</a>.</p>
+      </section>
+
+      <section class="research-area">
+        <h3>Evolutionary analyses of disease risk</h3>
+        <p>Evolutionary analyses can give insight into how <a href="https://doi.org/10.1038/s41467-024-44777-3">ecological structures can shape disease virulence</a>. Furthermore, I am interested in leveraging these models and simulation frameworks to gain insight in <a href="https://doi.org/10.1371/journal.pcbi.1013999">co-evolutionary patterns</a> and disease progression in hosts.</p>
+      </section>
+
+      <section class="research-area">
+        <h3>Malaria hotspot targeting and AI</h3>
+        <p>I am interested in the use of hierarchical Bayesian models and deep learning, to create <a href="https://github.com/jsheen/pixelMalariaBrazil">high-resolution predictions</a> of malaria hotspots in the Brazilian Amazon. I am also interested in the use of <a href="https://github.com/jsheen/pixelMalariaBrazil/blob/main/docs/aliado.md">LLM interfaces</a> to promote adoption of these predictions among healthcare workers towards autochthonous malaria elimination in Brazil by 2035.</p>
+      </section>
+    </div>
 
     <h2 class="section-title">News</h2>
     <ul class="news-list">
@@ -48,6 +56,45 @@ lazy_math: true   # posts are typeset when expanded, not while hidden
       <li><span class="date">{{ item.date | date: "%b %Y" }}</span><span>{{ item.text | markdownify | remove: "<p>" | remove: "</p>" | strip }}</span></li>
       {% endfor %}
     </ul>
+  </section>
+
+  <section class="tab-panel" id="publications" role="tabpanel" aria-labelledby="tab-publications" hidden>
+    <!-- First-author papers are those whose authors start with "Sheen, J." or
+         where "Sheen, J.*" marks a co-first author; all others are co-author papers. -->
+    <h3 class="pub-heading">First and co-first author</h3>
+    <ol class="pub-list" reversed>
+      {% for pub in site.data.publications %}
+      {% assign lead = pub.authors | slice: 0, 9 %}
+      {% assign is_first = false %}
+      {% if lead == "Sheen, J." %}{% assign is_first = true %}{% endif %}
+      {% if pub.authors contains "Sheen, J.*" %}{% assign is_first = true %}{% endif %}
+      {% if is_first %}
+        <li>
+          <span class="pub-authors">{{ pub.authors | replace: "Sheen, J.", "<strong>Sheen, J.</strong>" }}</span>
+          <a class="pub-title" href="{{ pub.url }}">“{{ pub.title }}.”</a>
+          <span class="pub-venue"><em>{{ pub.venue }}</em>, {{ pub.year }}.</span>
+        {% if pub.note %}<span class="pub-note">{{ pub.note }}</span>{% endif %}
+        </li>
+      {% endif %}
+      {% endfor %}
+    </ol>
+    <h3 class="pub-heading">Co-author</h3>
+    <ol class="pub-list" reversed>
+      {% for pub in site.data.publications %}
+      {% assign lead = pub.authors | slice: 0, 9 %}
+      {% assign is_first = false %}
+      {% if lead == "Sheen, J." %}{% assign is_first = true %}{% endif %}
+      {% if pub.authors contains "Sheen, J.*" %}{% assign is_first = true %}{% endif %}
+      {% unless is_first %}
+        <li>
+          <span class="pub-authors">{{ pub.authors | replace: "Sheen, J.", "<strong>Sheen, J.</strong>" }}</span>
+          <a class="pub-title" href="{{ pub.url }}">“{{ pub.title }}.”</a>
+          <span class="pub-venue"><em>{{ pub.venue }}</em>, {{ pub.year }}.</span>
+        {% if pub.note %}<span class="pub-note">{{ pub.note }}</span>{% endif %}
+        </li>
+      {% endunless %}
+      {% endfor %}
+    </ol>
   </section>
 
   <section class="tab-panel" id="photos" role="tabpanel" aria-labelledby="tab-photos" hidden>
