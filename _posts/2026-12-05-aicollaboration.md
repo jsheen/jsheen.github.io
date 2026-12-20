@@ -3,7 +3,7 @@ layout: post
 category: biotech
 title: "Links to explore AI and biology interface"
 date: 2026-12-05 09:00:00 -0500
-tags: [causal-inference, biotech]
+tags: [statistical-inference, biotech]
 ---
 
 Pipelines for phase III drug discovery trials (e.g. Roche's enicepatide for diabetes),<sup>[1](#ref-1)</sup> Integration of biological and machine learning priors into the clinical trial pipeline to improve translational medicine.<sup>[2](#ref-2)</sup> Specific ideas to explore: modeling evolution of biomarkers,<sup>[3](#ref-3)</sup> for better prediction of disease outcomes with foundation models,<sup>[4](#ref-4),[5](#ref-5)</sup> digital twins.<sup>[6](#ref-6)</sup> Tangential, but how to support Bayesian inference across small cohort sizes.

@@ -3,7 +3,7 @@ layout: post
 category: biotech
 title: "The dreams of reason"
 date: 2026-12-01 09:00:00 -0500
-tags: [biotech, causal-inference]
+tags: [biotech, statistical-inference]
 ---
 
 One of my favorite books as an undergraduate student was "The Dreams of Reason" by Heinz Pagels,<sup>[1](#ref-1)</sup> which was recommended to me by my biophysics professor. In it, Pagels describes the ability for computers to simulate biological systems. At the moment, I feel other dreams are emerging, and what's exciting is what happens when they interact, provide solutions to, and are eventually, inevitably, humbled by biological complexity. One needs a taste for the challenging and broad biological landscape, which can be both complex when considering drug discovery, yet ironically also scarce and limiting in the context of clinical trials for those same drugs. Artificial intelligence will undoubtedly innovate all parts of the pipeline over the next decade, but the methodologies to do so will be heterogeneous. It's its own active area of research.

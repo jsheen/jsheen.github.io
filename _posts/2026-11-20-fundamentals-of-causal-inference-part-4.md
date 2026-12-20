@@ -1,10 +1,10 @@
 ---
 layout: post
-category: causal-inference
+category: statistical-inference
 title: "Fundamentals of causal inference: part 4"
 summary: "Inverse probability of treatment weighting (IPTW), marginal structural models, IPTW estimation, weights, doubly robust estimators."
 date: 2026-11-20 09:03:00 -0500
-tags: [causal-inference]
+tags: [statistical-inference]
 math: true
 ---
 

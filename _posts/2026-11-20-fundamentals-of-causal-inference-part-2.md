@@ -1,10 +1,10 @@
 ---
 layout: post
-category: causal-inference
+category: statistical-inference
 title: "Fundamentals of causal inference: part 2"
 summary: "Confounding, DAGs, controlling for confounders."
 date: 2026-11-20 09:01:00 -0500
-tags: [causal-inference]
+tags: [statistical-inference]
 math: true
 ---
 

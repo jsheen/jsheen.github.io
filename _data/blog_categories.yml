@@ -4,5 +4,5 @@
   name: Biotech
 - id: bike-share
   name: Bike share
-- id: causal-inference
-  name: Causal inference
+- id: statistical-inference
+  name: Statistical inference

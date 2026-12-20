@@ -1,9 +1,9 @@
 ---
 layout: post
-category: causal-inference
+category: statistical-inference
 title: "Fundamentals of causal inference: part 3"
 date: 2026-11-20 09:02:00 -0500
-tags: [causal-inference]
+tags: [statistical-inference]
 math: true
 ---
 
