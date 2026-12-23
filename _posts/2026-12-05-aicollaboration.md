@@ -6,7 +6,9 @@ date: 2026-12-05 09:00:00 -0500
 tags: [statistical-inference, biotech]
 ---
 
-Pipelines for phase III drug discovery trials (e.g. Roche's enicepatide for diabetes),<sup>[1](#ref-1)</sup> Integration of biological and machine learning priors into the clinical trial pipeline to improve translational medicine.<sup>[2](#ref-2)</sup> Specific ideas to explore: modeling evolution of biomarkers,<sup>[3](#ref-3)</sup> for better prediction of disease outcomes with foundation models,<sup>[4](#ref-4),[5](#ref-5)</sup> digital twins.<sup>[6](#ref-6)</sup> Tangential, but how to support Bayesian inference across small cohort sizes.
+Pipelines for phase III drug discovery trials (e.g. Roche's enicepatide for diabetes).<sup>[1](#ref-1)</sup>
+
+Integration of biological and machine learning priors into the clinical trial pipeline to improve translational medicine.<sup>[2](#ref-2)</sup> Specific innovative ideas that, in addition to computer vision foundation models, can improve predictions: modeling evolution of biomarkers,<sup>[3](#ref-3) (including through genetic analyses),[4](#ref-4),[5](#ref-5)</sup> digital twins,<sup>[6](#ref-6)</sup> and pharmacokinetic models. After improving prediction, the things that can improve translation of these predictions include Bayesian models to see where prediction is strongest, as well as simulation studies from simple dynamical models, or other simple models, of disease progression fit with ML models for regulation. These models should either aim to improve predictions, or improve translational evidence base.
 
 Per-protocol estimates can be valid and may even be preferable to intention-to-treat effects.<sup>[7](#ref-7)</sup>
 
